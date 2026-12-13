@@ -4,20 +4,30 @@
 
 **Estado: en desarrollo — análisis funcional consolidado; evaluación de viabilidad técnica en curso.**
 
-Sistema de automatización administrativa para preparar rendiciones de viáticos laborales, orientado al desarrollo backend y a la integración de servicios externos.
+Sistema de automatización y gestión de rendiciones de viáticos laborales, desarrollado a partir del análisis de una necesidad operativa real del sector bancario.
+
+El proyecto busca integrar servicios externos, automatizar tareas administrativas y centralizar la información necesaria para la gestión de gastos, aplicando metodologías de ingeniería de software desde el relevamiento de requerimientos hasta la implementación de la solución.
 
 ## Problema
 
-Los viajes personales y laborales pueden coexistir en una misma cuenta de transporte. Identificar los gastos rendibles, recuperar comprobantes, calcular importes y recordar qué se presentó genera trabajo manual y riesgo de duplicaciones.
+La rendición de gastos de movilidad laboral requiere realizar múltiples tareas manuales: identificar los viajes asociados a actividades laborales, recuperar comprobantes, trasladar documentación entre plataformas, consolidar importes y llevar un seguimiento de los gastos presentados y pendientes de reintegro.
+
+La dispersión de la información y la falta de herramientas que integren estas tareas generan una carga administrativa recurrente, aumentan el riesgo de errores, duplicaciones y pérdida de comprobantes, y dificultan la trazabilidad de los gastos.
 
 ## Solución propuesta
 
-- Recuperar viajes de Uber mediante fuentes autorizadas, sujeto a viabilidad técnica, y registrar taxis manualmente.
-- Confirmar y clasificar viajes, asociar empresas y organizar comprobantes.
-- Calcular gastos pendientes y generar resúmenes y documentos para imprimir.
-- Registrar la presentación formal y consultar el historial sin modificar los sistemas institucionales.
+RendiCoop propone centralizar y automatizar la gestión de viáticos laborales, acompañando al usuario desde la identificación del gasto hasta su reintegro.
 
-En etapas posteriores se contempla el envío documental, recordatorios, conciliación de reintegros y estadísticas.
+La solución contempla:
+
+- Integración con servicios externos para recuperar información de viajes y comprobantes.
+- Clasificación de gastos personales y laborales.
+- Consolidación y validación de la documentación respaldatoria.
+- Generación de resúmenes y documentos de rendición.
+- Seguimiento de gastos pendientes, rendiciones presentadas y reintegros recibidos.
+- Notificaciones y recordatorios para reducir omisiones y tareas manuales.
+
+El sistema busca optimizar el proceso administrativo sin modificar los circuitos institucionales existentes, manteniendo el control del usuario sobre las operaciones y la privacidad de la información.
 
 ## Documentación
 
