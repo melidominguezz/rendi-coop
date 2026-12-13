@@ -2,7 +2,7 @@
 
 ![Estado: en progreso](https://img.shields.io/badge/Estado-En%20progreso-F2B134?style=flat-square)
 
-**Estado: en desarrollo — análisis funcional consolidado; viabilidad técnica pendiente.**
+**Estado: en desarrollo — análisis funcional consolidado; evaluación de viabilidad técnica en curso.**
 
 Sistema de automatización administrativa para preparar rendiciones de viáticos laborales, orientado al desarrollo backend y a la integración de servicios externos.
 
@@ -30,7 +30,15 @@ La especificación incluye procesos AS-IS y TO-BE, requerimientos, casos de uso,
 
 ## Estado técnico
 
-Las etapas 1–7 de análisis están elaboradas. La próxima etapa es verificar las fuentes autorizadas para recuperar viajes y comprobantes, y comparar canales de mensajería. Todavía no existe una implementación ejecutable, ni integraciones o pruebas ejecutadas. La arquitectura y las tecnologías se definirán después de la evaluación de viabilidad.
+Las etapas 1–7 de análisis están elaboradas. Actualmente se desarrolla la etapa 8, dedicada a la evaluación de viabilidad técnica.
+
+| Investigación | Estado | Resultados |
+|---|---|---|
+| Playwright | Prueba de concepto finalizada | Navegación, interacción HTML, recuperación de PDF y persistencia de sesiones de prueba validadas. [Documentación y scripts](experiments/playwright/) |
+| Gmail API | En curso | Autenticación OAuth 2.0, reutilización de tokens, búsqueda de correos y consulta de metadatos validadas. [Rama de investigación](https://github.com/melidominguezz/rendi-coop/tree/spike/gmail-feasibility) |
+| Integración con Uber | Pendiente de validación | Acceso automatizado al historial y recuperación de comprobantes sujetos a viabilidad y autorización del proveedor. |
+
+Las pruebas de concepto no constituyen una implementación productiva. La arquitectura y las tecnologías definitivas se definirán después de la evaluación de viabilidad.
 
 ## Privacidad
 
