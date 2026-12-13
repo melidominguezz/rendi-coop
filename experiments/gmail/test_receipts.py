@@ -5,11 +5,12 @@ servicio = conectar_gmail()
 
 resultado = servicio.users().messages().list(
     userId="me",
-    q="from:(uber.com)",
-    maxResults=20
+    q='from:noreply@uber.com subject:"Tu viaje"',
+    maxResults=50
 ).execute()
 
 mensajes = resultado.get("messages", [])
+cantidad = 0
 
 for mensaje in mensajes:
 
@@ -21,11 +22,19 @@ for mensaje in mensajes:
     ).execute()
 
     encabezados = {
-        h["name"]: h["value"]
+        h["name"].lower(): h["value"]
         for h in detalle["payload"]["headers"]
     }
 
-    print("Remitente:", encabezados.get("From"))
-    print("Asunto:", encabezados.get("Subject"))
-    print("Fecha:", encabezados.get("Date"))
-    print("-" * 50)
+    remitente = encabezados.get("from", "")
+    asunto = encabezados.get("subject", "")
+
+    if "Recibos de Uber" in remitente and asunto.startswith("Tu viaje"):
+        cantidad += 1
+
+        print("ID:", mensaje["id"])
+        print("Asunto:", asunto)
+        print("Fecha del correo:", encabezados.get("date"))
+        print("-" * 50)
+
+print("Total de recibos encontrados:", cantidad)
