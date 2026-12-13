@@ -1,13 +1,41 @@
+
+# Variables de entorno
 .env
 .env.*
 !.env.example
+
+# Credenciales y autenticacion
 *.pem
 *.key
 credentials*.json
 token*.json
+storage_state*.json
+
+# Datos privados y comprobantes
 private/
 receipts/
 backups/
-__pycache__/
+
+# Python
 .venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Experimentos de Playwright
+experiments/playwright/downloads/
+experiments/playwright/browser_profile/
+
+# Archivos temporales de Office
 ~$*
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
