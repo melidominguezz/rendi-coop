@@ -1,5 +1,7 @@
 # RendiCoop
 
+![Estado: en progreso](https://img.shields.io/badge/Estado-En%20progreso-F2B134?style=flat-square)
+
 **Estado: en desarrollo — análisis funcional consolidado; viabilidad técnica pendiente.**
 
 Sistema de automatización administrativa para preparar rendiciones de viáticos laborales, orientado al desarrollo backend y a la integración de servicios externos.
