@@ -1,6 +1,6 @@
 
 from bs4 import BeautifulSoup
-
+from normalizador import normalizar_importe 
 
 def extraer_datos(html):
 
@@ -24,4 +24,8 @@ def extraer_datos(html):
         "distancia_duracion": obtener_texto("distance_duration")
     }
 
+    importe_normalizado = normalizar_importe(datos["importe"])
+
+    datos["importe"] = importe_normalizado["importe"]
+    datos["moneda"] = importe_normalizado["moneda"]
     return datos
