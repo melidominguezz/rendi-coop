@@ -16,15 +16,13 @@ def extraer_datos(html):
         return elemento.get_text(strip=True) if elemento else None
 
     datos = {
-        "fecha": obtener_texto("header_date"),
-        "importe": obtener_texto("total_fare_amount"),
-        "origen": obtener_texto("address_point_0_address"),
-        "destino": obtener_texto("address_point_1_address"),
-        "hora_salida": obtener_texto("address_point_0_time"),
-        "hora_llegada": obtener_texto("address_point_1_time"),
-        "vehiculo": obtener_texto("vehicle_type"),
-        "distancia_duracion": obtener_texto("distance_duration")
-    }
+    "fecha": obtener_texto("header_date"),
+    "importe": obtener_texto("total_fare_amount"),
+    "origen": obtener_texto("address_point_0_address"),
+    "destino": obtener_texto("address_point_1_address"),
+    "hora_salida": obtener_texto("address_point_0_time"),
+    "hora_llegada": obtener_texto("address_point_1_time")
+}
 
     importe_normalizado = normalizar_importe(datos["importe"])
 
