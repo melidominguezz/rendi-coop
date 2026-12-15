@@ -1,6 +1,8 @@
 
 from bs4 import BeautifulSoup
-from normalizador import normalizar_importe 
+from normalizador import normalizar_importe, normalizar_fecha
+from normalizador import normalizar_importe, normalizar_fecha, normalizar_hora
+
 
 def extraer_datos(html):
 
@@ -28,4 +30,11 @@ def extraer_datos(html):
 
     datos["importe"] = importe_normalizado["importe"]
     datos["moneda"] = importe_normalizado["moneda"]
+
+    datos["fecha"] = normalizar_fecha(datos["fecha"])
+
+
+    datos["hora_salida"] = normalizar_hora(datos["hora_salida"])
+    datos["hora_llegada"] = normalizar_hora(datos["hora_llegada"])
+
     return datos
